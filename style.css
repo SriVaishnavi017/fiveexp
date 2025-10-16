@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: 2em;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: auto;
+  padding: 1.5em;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 1em;
+}
+
+input {
+  width: 100%;
+  padding: 0.5em;
+  margin-top: 0.3em;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+button {
+  padding: 0.6em 1.2em;
+  background-color: #28a745;
+  border: none;
+  color: white;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+  display: block;
+  margin-top: 0.2em;
+}
+
+#successMessage {
+  margin-top: 1em;
+  color: green;
+  font-weight: bold;
+}
